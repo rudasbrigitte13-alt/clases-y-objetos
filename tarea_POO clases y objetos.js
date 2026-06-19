@@ -1,27 +1,27 @@
 class Alumno {
-  // TODO: Agrega el atributo 'carrera' al constructor para que se asigne correctamente
+ 
   constructor(nombre, edad, carrera) {
     this.nombre = nombre; // String
     this.edad = edad; // Number
-    this.carrera = carrera; // Solucionado: Se asigna la carrera
+    this.carrera = carrera; 
   }
 
   mostrarInfo() {
-    // ⚠️ BUG CORREGIDO: Se cambiaron las comillas normales por Backticks (``) y se agregó el signo $
+  
     console.log(`Nombre: ${this.nombre}, Edad: ${this.edad}, Carrera: ${this.carrera}`);
   }
 }
 
 // TEST: Descomenta las siguientes líneas para probar tu código
-const alumno1 = new Alumno("María", 22, "Ingeniería en Informática");
+const alumno1 = new Alumno("Alicia", 25, "Asistente administrativo");
 alumno1.mostrarInfo();
 
 class BandaMusical {
   constructor(nombre, genero, integrantes, discos) {
     this.nombre = nombre; // String
     this.genero = genero; // String
-    this.integrantes = integrantes; // Number
-    this.discos = discos; // Se espera un Array de strings
+    this.integrantes = integrantes; // Number 
+    this.discos = discos; 
   }
 
   mostrarInfo() {
@@ -30,17 +30,15 @@ class BandaMusical {
 
   listarDiscos() {
     console.log("Discos publicados:");
-    // TODO SOLUCIONADO: Usamos .join() para mostrar los discos ordenados separados por comas
     console.log(this.discos.join(", "));
   }
 }
 
-// TODO SOLUCIONADO: Instancia de tu banda favorita
 const miBandaFavorita = new BandaMusical(
-  "Los Prisioneros",
-  "Rock",
-  3,
-  ["La voz de los '80", "Pateando piedras", "Corazones"]
+  "Fruko y sus tesos",
+  "Salsa",
+  15,
+  ["El preso", "El ausente", "El caminante"]
 );
 
 // TEST: Descomenta estas líneas para verificar
@@ -59,15 +57,12 @@ class Perro {
   }
 
   ladrar() {
-    // ⚠️ BUG CORREGIDO: Ahora usa Template Literals (`` y ${}) para decir su nombre
     console.log(`¡Guau guau! Soy ${this.nombre}`);
   }
 }
 
-// TODO SOLUCIONADO: Instancia del Perro Lipigas
-const perroFamoso = new Perro("Spike (Lipigas)", "Mestizo", 10);
+const perroFamoso = new Perro("chokolo", "Mestizo", 10);
 
-// TEST: Descomenta para probar
 perroFamoso.mostrarInfo();
 perroFamoso.ladrar();
 
@@ -86,29 +81,26 @@ class Festival {
     this.alimentoRecolectado = 0;
   }
 
-  // 1. TODO SOLUCIONADO: Método para invitar bandas
+ 
   invitarBanda(banda) {
     this.bandasInvitadas.push(banda); // Agrega la banda al array
   }
 
-  // 2. TODO SOLUCIONADO: Método para registrar la entrada de un alumno
   registrarAsistente(alumno) {
     this.asistentes.push(alumno);
-    // ⚠️ BUG CORREGIDO: Usamos += para SUMAR 2 kilos cada vez, en vez de reemplazarlo con un =
     this.alimentoRecolectado += 2; 
   }
 
-  // 3. TODO SOLUCIONADO: Método para verificar el éxito del evento
   verificarMeta() {
     console.log(`--- Balance del ${this.nombre} ---`);
     console.log(`Total recolectado: ${this.alimentoRecolectado}kg de una meta de ${this.metaAlimentoKg}kg.`);
     
     // Condicional para verificar el éxito
     if (this.alimentoRecolectado >= this.metaAlimentoKg) {
-      console.log("🎉 ¡Éxito total! Cumplimos y superamos la meta de alimento. ¡Gracias a todos! 🐾");
+      console.log(" ¡Éxito total! Cumplimos y superamos la meta de alimento. ¡Gracias a todos! 🐾");
     } else {
       const faltante = this.metaAlimentoKg - this.alimentoRecolectado;
-      console.log(`😢 No se logró la meta. Faltaron ${faltante}kg de alimento por recolectar.`);
+      console.log(` No se logró la meta. Faltaron ${faltante}kg de alimento por recolectar.`);
     }
   }
 }
